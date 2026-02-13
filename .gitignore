@@ -24,7 +24,6 @@ wheels/
 venv/
 .venv/
 env/
-.env
 
 # Project: do not push user data or large binaries
 data/
@@ -32,7 +31,6 @@ models/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -46,3 +44,5 @@ desktop.ini
 *.log
 *.tmp
 .cache/
+config.bat
+node_modules

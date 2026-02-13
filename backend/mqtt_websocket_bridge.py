@@ -18,6 +18,10 @@ Note: This script connects to an existing MQTT broker. For a full setup, you may
 to run mosquitto separately or use a cloud MQTT broker.
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import asyncio
 import json
